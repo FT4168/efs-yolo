@@ -1,0 +1,16 @@
+# Copy to data.yaml and edit the three paths.
+# The layout expected by train.py and eval_size.py is:
+#
+#   <root>/
+#     train/images/*.jpg   train/labels/*.txt
+#     val/images/*.jpg     val/labels/*.txt
+#     test/images/*.jpg    test/labels/*.txt
+
+path: /path/to/DFire        # dataset root
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: smoke
+  1: fire

@@ -1,0 +1,4 @@
+ultralytics==8.4.226
+numpy
+PyYAML
+Pillow
