@@ -112,7 +112,3 @@ Two implementation notes, both learned the hard way:
 
 MIT, see `LICENSE`.
 
-## Contact
-
-Lei Lei (corresponding author), School of Fire Prevention Engineering,
-China People's Police University.
